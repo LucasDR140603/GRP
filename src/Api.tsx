@@ -1,7 +1,7 @@
 import axios,{AxiosInstance,InternalAxiosRequestConfig,AxiosResponse,AxiosError} from 'axios'
 
 export const secure:boolean=true
-export const host:string=`http${secure?'s':''}://${secure?'www.asinova.es':'localhost:8080'}`
+export const host:string=secure?window.location.origin:'http://localhost:8080'
 export const url:string=`${host}/webapi`
 const api:AxiosInstance=axios.create({
     baseURL:url,

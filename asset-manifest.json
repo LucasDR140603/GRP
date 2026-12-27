@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/grp/static/css/main.9c0de170.css",
+    "main.js": "/grp/static/js/main.9aa784cd.js",
+    "static/js/453.138fc6ad.chunk.js": "/grp/static/js/453.138fc6ad.chunk.js",
+    "static/media/Asinova.png": "/grp/static/media/Asinova.b67b0d7e364fc48bb952.png",
+    "static/media/FondoFuturista.svg": "/grp/static/media/FondoFuturista.3f6dfe8625b17ee8c8b0.svg",
+    "index.html": "/grp/index.html",
+    "main.9c0de170.css.map": "/grp/static/css/main.9c0de170.css.map",
+    "main.9aa784cd.js.map": "/grp/static/js/main.9aa784cd.js.map",
+    "453.138fc6ad.chunk.js.map": "/grp/static/js/453.138fc6ad.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c0de170.css",
+    "static/js/main.9aa784cd.js"
+  ]
+}
